@@ -4,11 +4,20 @@
   "main": "index.js",
   "author": "Hannes Junnila",
   "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "start": "node -r dotenv/config index.js",
     "start:production": "node index.js",
     "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
-    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,css,md}\""
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "lint:check": "npm run format:check",
+    "lint:mega": "npx --yes mega-linter-runner@9 --flavor all --release v9.6.0",
+    "lint:mega:fix": "npx --yes mega-linter-runner@9 --flavor all --release v9.6.0 --fix",
+    "lint:mega:changed": "npx --yes mega-linter-runner@9 --flavor all --release v9.6.0 -e VALIDATE_ALL_CODEBASE=false",
+    "test:unit": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info --test-reporter=junit --test-reporter-destination=junit.xml \"test/**/*.test.js\"",
+    "check-and-build": "npm run lint:check && npm run test:unit"
   },
   "dependencies": {
     "postgraphile": "^4.14.1"

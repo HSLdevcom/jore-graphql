@@ -10,6 +10,16 @@ docker run --name jore-postgis -e POSTGRES_PASSWORD=mysecretpassword -d mdillon/
 
 Import data using [jore-graphql-import](https://github.com/HSLdevcom/jore-graphql-import)
 
+### Develop
+
+Requires Node 24.
+
+```
+npm install
+npm start
+npm run check-and-build
+```
+
 ### Install
 
 Build the container:

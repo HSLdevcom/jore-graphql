@@ -1,4 +1,10 @@
 .git
+.github
 .gitignore
 node_modules
 .env
+test
+lcov.info
+junit.xml
+AGENTS.md
+CLAUDE.md
