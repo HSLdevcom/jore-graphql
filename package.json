@@ -23,9 +23,9 @@
     "postgraphile": "^4.14.1"
   },
   "devDependencies": {
-    "dotenv": "^17.2.1",
+    "dotenv": "^18.0.0",
     "husky": "^9.1.7",
-    "lint-staged": "^16.2.3",
+    "lint-staged": "^17.5.1",
     "prettier": "^3.6.2"
   },
   "lint-staged": {
